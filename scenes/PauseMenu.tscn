@@ -1,0 +1,287 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/PauseMenu.gd" id="1"]
+
+[node name="PauseMenu" type="CanvasLayer"]
+script = ExtResource("1")
+
+[node name="Root" type="Control" parent="."]
+visible = false
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="DimBackground" type="ColorRect" parent="Root"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0, 0, 0, 0.6)
+mouse_filter = 0
+
+[node name="Panel" type="PanelContainer" parent="Root"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -240.0
+offset_top = -200.0
+offset_right = 240.0
+offset_bottom = 200.0
+
+[node name="MainPage" type="VBoxContainer" parent="Root/Panel"]
+alignment = 1
+
+[node name="Title" type="Label" parent="Root/Panel/MainPage"]
+text = "Paused"
+horizontal_alignment = 1
+
+[node name="ResumeButton" type="Button" parent="Root/Panel/MainPage"]
+focus_mode = 0
+text = "Resume"
+
+[node name="ControlsButton" type="Button" parent="Root/Panel/MainPage"]
+focus_mode = 0
+text = "Controls"
+
+[node name="InventoryButton" type="Button" parent="Root/Panel/MainPage"]
+focus_mode = 0
+text = "Inventory"
+
+[node name="CraftingButton" type="Button" parent="Root/Panel/MainPage"]
+focus_mode = 0
+text = "Crafting"
+
+[node name="ControlsPage" type="VBoxContainer" parent="Root/Panel"]
+visible = false
+alignment = 1
+
+[node name="StatusLabel" type="Label" parent="Root/Panel/ControlsPage"]
+text = "Click a key to rebind it"
+horizontal_alignment = 1
+
+[node name="MouseHintLabel" type="Label" parent="Root/Panel/ControlsPage"]
+text = "Left Click: Mine    Right Click: Place"
+horizontal_alignment = 1
+
+[node name="BindingsGrid" type="GridContainer" parent="Root/Panel/ControlsPage"]
+theme_override_constants/h_separation = 16
+theme_override_constants/v_separation = 6
+columns = 2
+
+[node name="MoveLeftLabel" type="Label" parent="Root/Panel/ControlsPage/BindingsGrid"]
+text = "Move Left"
+
+[node name="MoveLeftButton" type="Button" parent="Root/Panel/ControlsPage/BindingsGrid"]
+focus_mode = 0
+text = "A"
+
+[node name="MoveRightLabel" type="Label" parent="Root/Panel/ControlsPage/BindingsGrid"]
+text = "Move Right"
+
+[node name="MoveRightButton" type="Button" parent="Root/Panel/ControlsPage/BindingsGrid"]
+focus_mode = 0
+text = "D"
+
+[node name="JumpLabel" type="Label" parent="Root/Panel/ControlsPage/BindingsGrid"]
+text = "Jump"
+
+[node name="JumpButton" type="Button" parent="Root/Panel/ControlsPage/BindingsGrid"]
+focus_mode = 0
+text = "Space"
+
+[node name="SelectGrassLabel" type="Label" parent="Root/Panel/ControlsPage/BindingsGrid"]
+text = "Select Grass"
+
+[node name="SelectGrassButton" type="Button" parent="Root/Panel/ControlsPage/BindingsGrid"]
+focus_mode = 0
+text = "1"
+
+[node name="SelectDirtLabel" type="Label" parent="Root/Panel/ControlsPage/BindingsGrid"]
+text = "Select Dirt"
+
+[node name="SelectDirtButton" type="Button" parent="Root/Panel/ControlsPage/BindingsGrid"]
+focus_mode = 0
+text = "2"
+
+[node name="SelectStoneLabel" type="Label" parent="Root/Panel/ControlsPage/BindingsGrid"]
+text = "Select Stone"
+
+[node name="SelectStoneButton" type="Button" parent="Root/Panel/ControlsPage/BindingsGrid"]
+focus_mode = 0
+text = "3"
+
+[node name="SelectWoodLabel" type="Label" parent="Root/Panel/ControlsPage/BindingsGrid"]
+text = "Select Wood"
+
+[node name="SelectWoodButton" type="Button" parent="Root/Panel/ControlsPage/BindingsGrid"]
+focus_mode = 0
+text = "4"
+
+[node name="SelectLeafLabel" type="Label" parent="Root/Panel/ControlsPage/BindingsGrid"]
+text = "Select Leaf"
+
+[node name="SelectLeafButton" type="Button" parent="Root/Panel/ControlsPage/BindingsGrid"]
+focus_mode = 0
+text = "5"
+
+[node name="SelectWaterLabel" type="Label" parent="Root/Panel/ControlsPage/BindingsGrid"]
+text = "Select Water"
+
+[node name="SelectWaterButton" type="Button" parent="Root/Panel/ControlsPage/BindingsGrid"]
+focus_mode = 0
+text = "6"
+
+[node name="BackButton" type="Button" parent="Root/Panel/ControlsPage"]
+focus_mode = 0
+text = "Back"
+
+[node name="InventoryPage" type="VBoxContainer" parent="Root/Panel"]
+visible = false
+alignment = 1
+
+[node name="SlotsRow" type="HBoxContainer" parent="Root/Panel/InventoryPage"]
+alignment = 1
+theme_override_constants/separation = 16
+
+[node name="Slot0" type="PanelContainer" parent="Root/Panel/InventoryPage/SlotsRow"]
+mouse_filter = 0
+mouse_default_cursor_shape = 2
+
+[node name="Box0" type="VBoxContainer" parent="Root/Panel/InventoryPage/SlotsRow/Slot0"]
+
+[node name="Name" type="Label" parent="Root/Panel/InventoryPage/SlotsRow/Slot0/Box0"]
+text = "1 Grass"
+horizontal_alignment = 1
+
+[node name="Icon" type="ColorRect" parent="Root/Panel/InventoryPage/SlotsRow/Slot0/Box0"]
+custom_minimum_size = Vector2(40, 40)
+
+[node name="Count" type="Label" parent="Root/Panel/InventoryPage/SlotsRow/Slot0/Box0"]
+text = "x0"
+horizontal_alignment = 1
+
+[node name="Slot1" type="PanelContainer" parent="Root/Panel/InventoryPage/SlotsRow"]
+mouse_filter = 0
+mouse_default_cursor_shape = 2
+
+[node name="Box1" type="VBoxContainer" parent="Root/Panel/InventoryPage/SlotsRow/Slot1"]
+
+[node name="Name" type="Label" parent="Root/Panel/InventoryPage/SlotsRow/Slot1/Box1"]
+text = "2 Dirt"
+horizontal_alignment = 1
+
+[node name="Icon" type="ColorRect" parent="Root/Panel/InventoryPage/SlotsRow/Slot1/Box1"]
+custom_minimum_size = Vector2(40, 40)
+
+[node name="Count" type="Label" parent="Root/Panel/InventoryPage/SlotsRow/Slot1/Box1"]
+text = "x0"
+horizontal_alignment = 1
+
+[node name="Slot2" type="PanelContainer" parent="Root/Panel/InventoryPage/SlotsRow"]
+mouse_filter = 0
+mouse_default_cursor_shape = 2
+
+[node name="Box2" type="VBoxContainer" parent="Root/Panel/InventoryPage/SlotsRow/Slot2"]
+
+[node name="Name" type="Label" parent="Root/Panel/InventoryPage/SlotsRow/Slot2/Box2"]
+text = "3 Stone"
+horizontal_alignment = 1
+
+[node name="Icon" type="ColorRect" parent="Root/Panel/InventoryPage/SlotsRow/Slot2/Box2"]
+custom_minimum_size = Vector2(40, 40)
+
+[node name="Count" type="Label" parent="Root/Panel/InventoryPage/SlotsRow/Slot2/Box2"]
+text = "x0"
+horizontal_alignment = 1
+
+[node name="Slot3" type="PanelContainer" parent="Root/Panel/InventoryPage/SlotsRow"]
+mouse_filter = 0
+mouse_default_cursor_shape = 2
+
+[node name="Box3" type="VBoxContainer" parent="Root/Panel/InventoryPage/SlotsRow/Slot3"]
+
+[node name="Name" type="Label" parent="Root/Panel/InventoryPage/SlotsRow/Slot3/Box3"]
+text = "4 Wood"
+horizontal_alignment = 1
+
+[node name="Icon" type="ColorRect" parent="Root/Panel/InventoryPage/SlotsRow/Slot3/Box3"]
+custom_minimum_size = Vector2(40, 40)
+
+[node name="Count" type="Label" parent="Root/Panel/InventoryPage/SlotsRow/Slot3/Box3"]
+text = "x0"
+horizontal_alignment = 1
+
+[node name="Slot4" type="PanelContainer" parent="Root/Panel/InventoryPage/SlotsRow"]
+mouse_filter = 0
+mouse_default_cursor_shape = 2
+
+[node name="Box4" type="VBoxContainer" parent="Root/Panel/InventoryPage/SlotsRow/Slot4"]
+
+[node name="Name" type="Label" parent="Root/Panel/InventoryPage/SlotsRow/Slot4/Box4"]
+text = "5 Leaf"
+horizontal_alignment = 1
+
+[node name="Icon" type="ColorRect" parent="Root/Panel/InventoryPage/SlotsRow/Slot4/Box4"]
+custom_minimum_size = Vector2(40, 40)
+
+[node name="Count" type="Label" parent="Root/Panel/InventoryPage/SlotsRow/Slot4/Box4"]
+text = "x0"
+horizontal_alignment = 1
+
+[node name="Slot5" type="PanelContainer" parent="Root/Panel/InventoryPage/SlotsRow"]
+mouse_filter = 0
+mouse_default_cursor_shape = 2
+
+[node name="Box5" type="VBoxContainer" parent="Root/Panel/InventoryPage/SlotsRow/Slot5"]
+
+[node name="Name" type="Label" parent="Root/Panel/InventoryPage/SlotsRow/Slot5/Box5"]
+text = "6 Water"
+horizontal_alignment = 1
+
+[node name="Icon" type="ColorRect" parent="Root/Panel/InventoryPage/SlotsRow/Slot5/Box5"]
+custom_minimum_size = Vector2(40, 40)
+
+[node name="Count" type="Label" parent="Root/Panel/InventoryPage/SlotsRow/Slot5/Box5"]
+text = "x0"
+horizontal_alignment = 1
+
+[node name="InventoryBackButton" type="Button" parent="Root/Panel/InventoryPage"]
+focus_mode = 0
+text = "Back"
+
+[node name="CraftingPage" type="VBoxContainer" parent="Root/Panel"]
+visible = false
+alignment = 1
+
+[node name="RecipeScroll" type="ScrollContainer" parent="Root/Panel/CraftingPage"]
+custom_minimum_size = Vector2(0, 260)
+horizontal_scroll_mode = 0
+
+[node name="RecipeList" type="VBoxContainer" parent="Root/Panel/CraftingPage/RecipeScroll"]
+theme_override_constants/separation = 8
+size_flags_horizontal = 3
+
+[node name="CraftingBackButton" type="Button" parent="Root/Panel/CraftingPage"]
+focus_mode = 0
+text = "Back"
+
+[connection signal="gui_input" from="Root/Panel/InventoryPage/SlotsRow/Slot0" to="." method="_on_slot_gui_input" binds=[0]]
+[connection signal="gui_input" from="Root/Panel/InventoryPage/SlotsRow/Slot1" to="." method="_on_slot_gui_input" binds=[1]]
+[connection signal="gui_input" from="Root/Panel/InventoryPage/SlotsRow/Slot2" to="." method="_on_slot_gui_input" binds=[2]]
+[connection signal="gui_input" from="Root/Panel/InventoryPage/SlotsRow/Slot3" to="." method="_on_slot_gui_input" binds=[3]]
+[connection signal="gui_input" from="Root/Panel/InventoryPage/SlotsRow/Slot4" to="." method="_on_slot_gui_input" binds=[4]]
+[connection signal="gui_input" from="Root/Panel/InventoryPage/SlotsRow/Slot5" to="." method="_on_slot_gui_input" binds=[5]]
+[connection signal="pressed" from="Root/Panel/MainPage/ResumeButton" to="." method="_on_resume_pressed"]
+[connection signal="pressed" from="Root/Panel/MainPage/ControlsButton" to="." method="_on_controls_pressed"]
+[connection signal="pressed" from="Root/Panel/MainPage/InventoryButton" to="." method="_on_inventory_pressed"]
+[connection signal="pressed" from="Root/Panel/MainPage/CraftingButton" to="." method="_on_crafting_pressed"]
+[connection signal="pressed" from="Root/Panel/ControlsPage/BindingsGrid/MoveLeftButton" to="." method="_on_key_button_pressed" binds=["move_left"]]
+[connection signal="pressed" from="Root/Panel/ControlsPage/BindingsGrid/MoveRightButton" to="." method="_on_key_button_pressed" binds=["move_right"]]
+[connection signal="pressed" from="Root/Panel/ControlsPage/BindingsGrid/JumpButton" to="." method="_on_key_button_pressed" binds=["jump"]]
+[connection signal="pressed" from="Root/Panel/ControlsPage/BindingsGrid/SelectGrassButton" to="." method="_on_key_button_pressed" binds=["select_grass"]]
+[connection signal="pressed" from="Root/Panel/ControlsPage/BindingsGrid/SelectDirtButton" to="." method="_on_key_button_pressed" binds=["select_dirt"]]
+[connection signal="pressed" from="Root/Panel/ControlsPage/BindingsGrid/SelectStoneButton" to="." method="_on_key_button_pressed" binds=["select_stone"]]
+[connection signal="pressed" from="Root/Panel/ControlsPage/BindingsGrid/SelectWoodButton" to="." method="_on_key_button_pressed" binds=["select_wood"]]
+[connection signal="pressed" from="Root/Panel/ControlsPage/BindingsGrid/SelectLeafButton" to="." method="_on_key_button_pressed" binds=["select_leaf"]]
+[connection signal="pressed" from="Root/Panel/ControlsPage/BindingsGrid/SelectWaterButton" to="." method="_on_key_button_pressed" binds=["select_water"]]
+[connection signal="pressed" from="Root/Panel/ControlsPage/BackButton" to="." method="_on_back_pressed"]
+[connection signal="pressed" from="Root/Panel/InventoryPage/InventoryBackButton" to="." method="_on_back_pressed"]
+[connection signal="pressed" from="Root/Panel/CraftingPage/CraftingBackButton" to="." method="_on_back_pressed"]
